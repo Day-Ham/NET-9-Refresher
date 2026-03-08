@@ -1,0 +1,30 @@
+# Visual Studio Build Results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bin/
+obj/
+
+# Visual Studio Metadata & Temp files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ASP.NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Environment Secrets & Settings
+appsettings.Development.json
+appsettings.Local.json
+.env
+usersecrets.json
+
+# Tooling (NuGet, Node, etc.)
+/packages/
+node_modules/
+.ntvs_analysis.dat
